@@ -1,0 +1,1540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sony Dodla | Portfolio</title>
+
+    <meta name="description" content="Sony Dodla - Computer Science Undergraduate, Aspiring Software Developer and AI & ML Enthusiast.">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #ff7043;
+            --dark: #151515;
+            --background: #f5f5f5;
+            --white: #ffffff;
+            --text: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 85px;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(15, 15, 15, 0.95);
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        nav .logo {
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: var(--primary);
+        }
+
+        nav ul {
+            display: flex;
+            gap: 22px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Home Section */
+
+        header {
+            min-height: 100vh;
+            background:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.75),
+                    rgba(0, 0, 0, 0.75)
+                ),
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085')
+                no-repeat center/cover;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 100px 20px 40px;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero-label {
+            color: var(--primary);
+            font-size: 1rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 15px;
+        }
+
+        header h1 span {
+            color: var(--primary);
+        }
+
+        .hero-role {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            max-width: 700px;
+            margin: auto;
+            color: #dddddd;
+            font-size: 1.05rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: #151515;
+            padding: 12px 25px;
+            border: 2px solid var(--primary);
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #e85c30;
+            border-color: #e85c30;
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            border-color: white;
+            color: var(--dark);
+        }
+
+        /* Common Section Styles */
+
+        section {
+            padding: 80px 20px;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--dark);
+            margin-bottom: 12px;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 65px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 5px;
+            margin: 12px auto;
+        }
+
+        .section-description {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        /* About Section */
+
+        .about-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 45px;
+            align-items: center;
+            margin-top: 40px;
+        }
+
+        .about-text {
+            flex: 2;
+            min-width: 280px;
+        }
+
+        .about-text h3 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+        }
+
+        .about-photo {
+            flex: 1;
+            text-align: center;
+        }
+
+        .about-photo img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 15px;
+            border: 4px solid white;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .education-box {
+            background: white;
+            border-left: 4px solid var(--primary);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .education-box h4 {
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .education-box p {
+            margin-bottom: 5px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            text-align: center;
+            padding: 20px 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+        }
+
+        .stat-card h3 {
+            color: var(--primary);
+            font-size: 1.8rem;
+        }
+
+        .stat-card p {
+            font-size: 0.9rem;
+        }
+
+        /* Technical Skills */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-icon {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .skill-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #fff0eb;
+            color: #a63d1d;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* Projects */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            padding: 28px;
+            border-top: 4px solid var(--primary);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .project-icon {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            color: #222;
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+        }
+
+        .project-card p {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .project-card ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        .project-card li {
+            margin-bottom: 8px;
+        }
+
+        .featured-project {
+            grid-column: 1 / -1;
+        }
+
+        .featured-label {
+            display: inline-block;
+            color: #a63d1d;
+            background: #fff0eb;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* Internships */
+
+        .timeline {
+            max-width: 900px;
+            margin: auto;
+            border-left: 3px solid var(--primary);
+            padding-left: 30px;
+        }
+
+        .timeline-item {
+            position: relative;
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            background: var(--primary);
+            border: 3px solid var(--background);
+            border-radius: 50%;
+            left: -40px;
+            top: 28px;
+        }
+
+        .timeline-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .organization {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .duration {
+            display: block;
+            color: #666;
+            font-size: 0.85rem;
+            margin: 5px 0 12px;
+        }
+
+        .timeline-item p {
+            color: #555;
+        }
+
+        /* Achievements and Certifications */
+
+        .achievement-grid,
+        .certification-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .achievement-card,
+        .certification-card {
+            background: white;
+            padding: 28px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .achievement-card:hover,
+        .certification-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .achievement-card i,
+        .certification-card i {
+            font-size: 2.3rem;
+            color: var(--primary);
+            margin-bottom: 18px;
+        }
+
+        .achievement-card h3,
+        .certification-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .achievement-card p,
+        .certification-card p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* Contact Section */
+
+        .contact-section {
+            max-width: 100%;
+            background: #202020;
+            color: white;
+        }
+
+        .contact-section .section-title {
+            color: white;
+        }
+
+        .contact-section .section-description {
+            color: #cccccc;
+        }
+
+        .contact-grid {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-card {
+            text-align: center;
+            background: #2d2d2d;
+            padding: 25px 15px;
+            border-radius: 10px;
+        }
+
+        .contact-card i {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 8px;
+        }
+
+        .contact-card a,
+        .contact-card p {
+            color: #dddddd;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-card a:hover {
+            color: var(--primary);
+        }
+
+        .contact-button {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            background: #111;
+            color: #cccccc;
+            font-size: 0.9rem;
+        }
+
+        footer i {
+            color: var(--primary);
+        }
+
+        /* Back to Top Button */
+
+        #backToTop {
+            display: none;
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            background: var(--primary);
+            color: #151515;
+            font-size: 1.2rem;
+            cursor: pointer;
+            z-index: 999;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 1000px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #151515;
+                flex-direction: column;
+                padding: 25px;
+                gap: 18px;
+                text-align: center;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 60px 20px;
+            }
+
+            .about-container {
+                flex-direction: column-reverse;
+            }
+
+            .about-text {
+                min-width: 0;
+                width: 100%;
+            }
+
+            .about-photo img {
+                max-width: 230px;
+            }
+
+            .hero-role {
+                font-size: 1.05rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .projects-grid,
+            .skills-grid,
+            .achievement-grid,
+            .certification-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline {
+                padding-left: 22px;
+            }
+
+            .timeline-item::before {
+                left: -32px;
+            }
+
+            .timeline-item {
+                padding: 20px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+                animation: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <div class="logo">Sony Dodla.</div>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-controls="navLinks"
+                aria-expanded="false">
+
+            <i class="fas fa-bars"></i>
+
+        </button>
+
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#internships">Internships</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+
+    <header id="home">
+
+        <div class="hero-content">
+
+            <p class="hero-label" data-aos="fade-down">
+                Welcome to my portfolio
+            </p>
+
+            <h1 data-aos="fade-up">
+                Hi, I'm <span>Sony Dodla</span>
+            </h1>
+
+            <p class="hero-role" data-aos="fade-up">
+                Computer Science Undergraduate |
+                Aspiring Software Developer |
+                AI &amp; ML Enthusiast
+            </p>
+
+            <p class="hero-description" data-aos="fade-up">
+                Passionate about building scalable and efficient
+                applications, solving real-world problems, and
+                exploring innovative technologies through clean
+                and optimized coding practices.
+            </p>
+
+            <div class="hero-buttons" data-aos="fade-up">
+
+                <a href="#projects" class="btn">
+                    <i class="fas fa-code"></i>
+                    View My Projects
+                </a>
+
+                <a href="updated%20Resume.pdf"
+                   class="btn btn-outline"
+                   download="updated Resume.pdf">
+
+                    <i class="fas fa-download"></i>
+                    Download Resume
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- About Me -->
+
+    <section id="about">
+
+        <h2 class="section-title" data-aos="fade-up">
+            About Me
+        </h2>
+
+        <div class="about-container">
+
+            <div class="about-text" data-aos="fade-right">
+
+                <h3>Get to Know Me</h3>
+
+                <p>
+                    Hi! I'm Sony Dodla, a Computer Science and
+                    Engineering undergraduate at SR University,
+                    Warangal, with a strong foundation in Data
+                    Structures, Algorithms, and Software Development.
+                </p>
+
+                <p>
+                    I am passionate about developing scalable
+                    applications and solving real-world problems
+                    through technology. My interests include
+                    Software Development, Artificial Intelligence,
+                    Machine Learning, and Data Science.
+                </p>
+
+                <p>
+                    Through my academic projects and internships,
+                    I have gained practical experience in Python
+                    programming, machine learning, data analysis,
+                    and full-stack application development.
+                </p>
+
+                <div class="education-box">
+
+                    <h4>
+                        <i class="fas fa-graduation-cap"></i>
+                        Education
+                    </h4>
+
+                    <p>
+                        <strong>
+                            Bachelor of Technology (B.Tech)
+                        </strong>
+                    </p>
+
+                    <p>Computer Science and Engineering</p>
+
+                    <p>SR University, Warangal, Telangana</p>
+
+                    <p>
+                        <strong>Duration:</strong> 2023 – 2027
+                    </p>
+
+                    <p>
+                        <strong>CGPA:</strong> 9.108
+                    </p>
+
+                    <p>
+                        <strong>Expected Graduation:</strong> 2027
+                    </p>
+
+                </div>
+
+                <a href="updated%20Resume.pdf"
+                   class="btn"
+                   download="updated Resume.pdf">
+
+                    <i class="fas fa-file-pdf"></i>
+                    Download Resume
+
+                </a>
+
+            </div>
+
+            <div class="about-photo" data-aos="fade-left">
+
+                <img src="profile.jpg"
+                     alt="Profile photo of Sony Dodla">
+
+            </div>
+
+        </div>
+
+        <div class="stats-grid" data-aos="fade-up">
+
+            <div class="stat-card">
+                <h3>9.108</h3>
+                <p>CGPA</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>100+</h3>
+                <p>LeetCode Problems</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>4</h3>
+                <p>Internships</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>4</h3>
+                <p>Projects</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Technical Skills -->
+
+    <section id="skills">
+
+        <h2 class="section-title" data-aos="fade-up">
+            Technical Skills
+        </h2>
+
+        <p class="section-description" data-aos="fade-up">
+            Technologies, tools, and core computer science concepts
+        </p>
+
+        <div class="skills-grid">
+
+            <!-- Programming Languages -->
+
+            <div class="skill-card" data-aos="fade-up">
+
+                <i class="fas fa-code skill-icon"></i>
+
+                <h3>Programming Languages</h3>
+
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">SQL</span>
+                </div>
+
+            </div>
+
+            <!-- Web Technologies -->
+
+            <div class="skill-card" data-aos="fade-up">
+
+                <i class="fas fa-globe skill-icon"></i>
+
+                <h3>Web Technologies</h3>
+
+                <div class="tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                </div>
+
+            </div>
+
+            <!-- Tools -->
+
+            <div class="skill-card" data-aos="fade-up">
+
+                <i class="fas fa-screwdriver-wrench skill-icon"></i>
+
+                <h3>Development Tools</h3>
+
+                <div class="tags">
+                    <span class="tag">Git</span>
+                    <span class="tag">Visual Studio Code</span>
+                </div>
+
+            </div>
+
+            <!-- Core Concepts -->
+
+            <div class="skill-card" data-aos="fade-up">
+
+                <i class="fas fa-brain skill-icon"></i>
+
+                <h3>Core Concepts</h3>
+
+                <div class="tags">
+
+                    <span class="tag">
+                        Data Structures &amp; Algorithms
+                    </span>
+
+                    <span class="tag">OOPs</span>
+                    <span class="tag">DBMS</span>
+                    <span class="tag">Operating Systems</span>
+
+                </div>
+
+            </div>
+
+            <!-- Database -->
+
+            <div class="skill-card" data-aos="fade-up">
+
+                <i class="fas fa-database skill-icon"></i>
+
+                <h3>Database</h3>
+
+                <div class="tags">
+                    <span class="tag">MySQL</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+
+    <section id="projects">
+
+        <h2 class="section-title" data-aos="fade-up">
+            My Projects
+        </h2>
+
+        <p class="section-description" data-aos="fade-up">
+            Practical applications showcasing my technical
+            and problem-solving abilities
+        </p>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+
+            <div class="project-card featured-project"
+                 data-aos="fade-up">
+
+                <span class="featured-label">
+                    Featured Project
+                </span>
+
+                <div class="project-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+
+                <h3>
+                    AI-Powered Career Guidance &amp; Placement Portal
+                </h3>
+
+                <p>
+                    An AI-powered placement preparation platform
+                    designed to help students identify skill gaps,
+                    explore suitable career opportunities, and
+                    improve their interview preparation.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Developed a resume analysis system that
+                        extracts technical skills and matches resumes
+                        with job descriptions to identify skill gaps.
+                    </li>
+
+                    <li>
+                        Integrated personalized career-role
+                        recommendations.
+                    </li>
+
+                    <li>
+                        Developed a Learning Hub featuring lessons,
+                        coding examples, and quizzes.
+                    </li>
+
+                    <li>
+                        Implemented voice-based HR and technical
+                        interview practice.
+                    </li>
+
+                    <li>
+                        Integrated learning and interview history
+                        tracking.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">NLP</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">MongoDB</span>
+                </div>
+
+            </div>
+
+            <!-- Project 2 -->
+
+            <div class="project-card" data-aos="fade-up">
+
+                <div class="project-icon">
+                    <i class="fas fa-cloud-sun"></i>
+                </div>
+
+                <h3>Weather App</h3>
+
+                <p>
+                    Developed a responsive weather application
+                    that retrieves weather information using
+                    the OpenWeatherMap API and presents it
+                    through a user-friendly interface.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">API</span>
+                </div>
+
+            </div>
+
+            <!-- Project 3 -->
+
+            <div class="project-card" data-aos="fade-up">
+
+                <div class="project-icon">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+
+                <h3>Tic Tac Toe Game</h3>
+
+                <p>
+                    Implemented a two-player interactive game
+                    with optimized win-checking logic, ensuring
+                    smooth gameplay and a responsive user
+                    interface.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                </div>
+
+            </div>
+
+            <!-- Project 4 -->
+
+            <div class="project-card" data-aos="fade-up">
+
+                <div class="project-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    Developed a responsive and animated
+                    portfolio website to showcase projects,
+                    technical skills, and achievements with
+                    improved user experience and navigation.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Internships Section -->
+
+    <section id="internships">
+
+        <h2 class="section-title" data-aos="fade-up">
+            Internship Experience
+        </h2>
+
+        <p class="section-description" data-aos="fade-up">
+            Practical learning and professional development
+        </p>
+
+        <div class="timeline">
+
+            <!-- Internship 1 -->
+
+            <div class="timeline-item" data-aos="fade-up">
+
+                <h3>Python Full Stack Virtual Internship</h3>
+
+                <span class="organization">AICTE</span>
+
+                <span class="duration">
+                    <i class="far fa-calendar-alt"></i>
+                    January 2026 – March 2026
+                </span>
+
+                <p>
+                    Developed full-stack applications integrating
+                    frontend interfaces with backend logic using
+                    Python, improving functionality and user
+                    interaction.
+                </p>
+
+            </div>
+
+            <!-- Internship 2 -->
+
+            <div class="timeline-item" data-aos="fade-up">
+
+                <h3>Artificial Intelligence Intern</h3>
+
+                <span class="organization">Internvision</span>
+
+                <span class="duration">
+                    <i class="far fa-calendar-alt"></i>
+                    September 2025 – November 2025
+                </span>
+
+                <p>
+                    Implemented supervised learning algorithms
+                    for classification tasks and optimized models
+                    using feature selection and tuning techniques.
+                </p>
+
+            </div>
+
+            <!-- Internship 3 -->
+
+            <div class="timeline-item" data-aos="fade-up">
+
+                <h3>Data Science Intern</h3>
+
+                <span class="organization">Oasis Infobyte</span>
+
+                <span class="duration">
+                    <i class="far fa-calendar-alt"></i>
+                    August 2025 – September 2025
+                </span>
+
+                <p>
+                    Conducted data cleaning and exploratory data
+                    analysis on real-world datasets using Python
+                    to extract meaningful insights and support
+                    data-driven decisions.
+                </p>
+
+            </div>
+
+            <!-- Internship 4 -->
+
+            <div class="timeline-item" data-aos="fade-up">
+
+                <h3>AI-ML Virtual Internship</h3>
+
+                <span class="organization">AICTE</span>
+
+                <span class="duration">
+                    <i class="far fa-calendar-alt"></i>
+                    July 2024 – September 2024
+                </span>
+
+                <p>
+                    Built and evaluated machine learning models
+                    using Python, Pandas, and Scikit-learn,
+                    performing data preprocessing and improving
+                    model performance on structured datasets.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Achievements Section -->
+
+    <section id="achievements">
+
+        <h2 class="section-title" data-aos="fade-up">
+            Achievements
+        </h2>
+
+        <p class="section-description" data-aos="fade-up">
+            Milestones in my coding and academic journey
+        </p>
+
+        <div class="achievement-grid">
+
+            <div class="achievement-card" data-aos="fade-up">
+
+                <i class="fas fa-code"></i>
+
+                <h3>100+ LeetCode Problems</h3>
+
+                <p>
+                    Solved over 100 LeetCode problems,
+                    demonstrating strong Data Structures
+                    and Algorithms skills.
+                </p>
+
+            </div>
+
+            <div class="achievement-card" data-aos="fade-up">
+
+                <i class="fas fa-medal"></i>
+
+                <h3>LeetCode 50-Day Coding Badge</h3>
+
+                <p>
+                    Earned the 50-Day Coding Badge,
+                    demonstrating consistency and dedication
+                    to problem-solving.
+                </p>
+
+            </div>
+
+            <div class="achievement-card" data-aos="fade-up">
+
+                <i class="fas fa-trophy"></i>
+
+                <h3>GDSC Virtual Internship</h3>
+
+                <p>
+                    Selected for the GDSC Virtual Internship
+                    among top applicants.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Certifications Section -->
+
+    <section id="certifications">
+
+        <h2 class="section-title" data-aos="fade-up">
+            Certifications
+        </h2>
+
+        <p class="section-description" data-aos="fade-up">
+            Continuous learning and technical participation
+        </p>
+
+        <div class="certification-grid">
+
+            <div class="certification-card" data-aos="fade-up">
+
+                <i class="fas fa-certificate"></i>
+
+                <h3>Problem Solving (Basic)</h3>
+
+                <p>HackerRank</p>
+
+            </div>
+
+            <div class="certification-card" data-aos="fade-up">
+
+                <i class="fas fa-award"></i>
+
+                <h3>CodeQuest Coding Challenge</h3>
+
+                <p>SR University</p>
+
+                <p>March 2024 – April 2024</p>
+
+            </div>
+
+            <div class="certification-card" data-aos="fade-up">
+
+                <i class="fas fa-laptop-code"></i>
+
+                <h3>Techstrom Hackathon Participation</h3>
+
+                <p>SR University</p>
+
+                <p>2025</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="contact-section">
+
+        <h2 class="section-title" data-aos="fade-up">
+            Get In Touch
+        </h2>
+
+        <p class="section-description" data-aos="fade-up">
+            Open to internship opportunities, entry-level roles,
+            and exciting project collaborations.
+        </p>
+
+        <div class="contact-grid">
+
+            <div class="contact-card" data-aos="fade-up">
+
+                <i class="fas fa-envelope"></i>
+
+                <h3>Email</h3>
+
+                <a href="mailto:sonydodla1105@gmail.com">
+                    sonydodla1105@gmail.com
+                </a>
+
+            </div>
+
+            <div class="contact-card" data-aos="fade-up">
+
+                <i class="fas fa-map-marker-alt"></i>
+
+                <h3>Location</h3>
+
+                <p>Bhupalpally, Telangana, India</p>
+
+            </div>
+
+            <div class="contact-card" data-aos="fade-up">
+
+                <i class="fas fa-graduation-cap"></i>
+
+                <h3>Education</h3>
+
+                <p>SR University</p>
+
+                <p>2027 Graduating Batch</p>
+
+            </div>
+
+        </div>
+
+        <div class="contact-button" data-aos="fade-up">
+
+            <a href="mailto:sonydodla1105@gmail.com"
+               class="btn">
+
+                <i class="fas fa-paper-plane"></i>
+                Contact Me
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; <span id="year">2026</span>
+            Sony Dodla. All Rights Reserved.
+        </p>
+
+        <p>
+            Designed and Developed with
+            <i class="fas fa-heart"></i>
+            using HTML, CSS &amp; JavaScript.
+        </p>
+
+    </footer>
+
+    <!-- Back to Top Button -->
+
+    <button id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Animation Script -->
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+
+        // Initialize scroll animations
+
+        if (typeof AOS !== 'undefined') {
+
+            AOS.init({
+                duration: 800,
+                once: true,
+                offset: 50,
+                disable: function () {
+                    return window.matchMedia(
+                        '(prefers-reduced-motion: reduce)'
+                    ).matches;
+                }
+            });
+
+        } else {
+
+            // Keep content visible if the animation library fails.
+
+            document.querySelectorAll('[data-aos]')
+                .forEach(function (element) {
+                    element.removeAttribute('data-aos');
+                });
+
+        }
+
+        // Responsive mobile navigation
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        function closeMenu() {
+
+            navLinks.classList.remove('active');
+
+            menuToggle.setAttribute('aria-expanded', 'false');
+
+            menuToggle.innerHTML =
+                '<i class="fas fa-bars"></i>';
+
+        }
+
+        menuToggle.addEventListener('click', function () {
+
+            const isOpen = navLinks.classList.toggle('active');
+
+            menuToggle.setAttribute('aria-expanded', isOpen);
+
+            menuToggle.innerHTML = isOpen
+                ? '<i class="fas fa-times"></i>'
+                : '<i class="fas fa-bars"></i>';
+
+        });
+
+        document.querySelectorAll('#navLinks a')
+            .forEach(function (link) {
+
+                link.addEventListener('click', closeMenu);
+
+            });
+
+        document.addEventListener('keydown', function (event) {
+
+            if (event.key === 'Escape') {
+                closeMenu();
+            }
+
+        });
+
+        // Back to top functionality
+
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function () {
+
+            if (window.scrollY > 400) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+
+        });
+
+        backToTop.addEventListener('click', function () {
+
+            window.scrollTo({
+                top: 0,
+                behavior: window.matchMedia(
+                    '(prefers-reduced-motion: reduce)'
+                ).matches ? 'auto' : 'smooth'
+            });
+
+        });
+
+        // Automatically update footer year
+
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
